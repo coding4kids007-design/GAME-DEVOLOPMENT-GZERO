@@ -1,0 +1,25 @@
+Additional Practice
+
+1. Color-Changing Clicker
+
+Create one actor that moves to where you click. Each time you click, the actor changes to a different image (like a red circle, then blue circle, then green circle). Students practice mouse events and changing actor attributes.
+
+2. Click Counter Game
+
+Make an actor move to mouse clicks and count how many times the player clicked. Display the count on screen using screen.draw.text(). Students learn to combine mouse events with variables and text display.
+
+3. Stay in the Box
+
+Create an actor that follows mouse clicks, but add boundaries so it can't leave the screen edges. If you click outside the play area, the actor moves to the nearest valid position. This teaches simple boundary checking with if statements.
+
+4. Two Actors, Two Controls
+
+Make two different actors - one moves to left mouse clicks, another moves to right mouse clicks (if your lesson covered this), or use keyboard keys for the second actor. Students practice handling multiple actors and different input methods.
+
+5. Click Trail
+
+Each time you click, create a small actor (like a dot or star) at that position that stays on screen. The main actor moves between clicks. Students end up with a visual trail showing everywhere they clicked. This introduces working with lists of actors in a simple way.
+
+6. Basketball shooter
+
+Create a basketball shooting game where the player clicks the mouse to shoot a ball towards a hoop. Apply gravity to the ball’s movement, detect when the ball passes through the hoop to increase the score, and reset the ball after a successful or missed shot.

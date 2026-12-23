@@ -1,0 +1,11 @@
+Additional Practice
+
+1. Create and Display (Basic) - Creates a 3x3 matrix and displays it row by row
+
+2. Matrix Addition (Intermediate) - Adds two 3x3 matrices element by element
+
+3. Find Maximum (Basic) - Finds the largest element and its position in the matrix
+
+4. Transpose Matrix (Intermediate) - Converts a 3x4 matrix to 4x3 by swapping rows and columns
+
+5. Magic Square Checker (Advanced) - Checks if all rows, columns, and diagonals sum to the same value

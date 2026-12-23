@@ -1,0 +1,25 @@
+Additional Practice
+
+1- Space Star Catcher
+
+Move a spaceship to collect glowing stars in space.
+
+2- Ocean Pearl Hunter
+
+A diver collects pearls underwater while swimming around.
+
+3- Pizza Delivery Dash
+
+Collect pizzas across the city before time runs out.
+
+4- Snowman Gift Collector
+
+Help a snowman collect gifts in winter land.
+
+5- Farm Harvest Game
+
+Move a farmer around the field and collect vegetables.
+
+6: Collect the Apples
+
+Move a basket left and right using the keyboard to catch a falling apple. The apple should fall from the top at a constant speed, reset when caught or missed, and the score should increase every time the apple is caught.

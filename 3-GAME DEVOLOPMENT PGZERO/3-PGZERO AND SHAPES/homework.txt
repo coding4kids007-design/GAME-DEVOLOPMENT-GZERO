@@ -1,0 +1,25 @@
+Additional Practice
+
+Animated Sun and Clouds
+Question:
+Draw a sun that slowly moves across the sky, with static clouds made of overlapping circles.
+
+ 
+
+Draw a Smiley Face
+Question:
+Draw a smiley face using circles and lines. Include eyes and a smiling mouth.
+
+Pattern with Circles and Squares
+Question:
+Create a repeating geometric pattern with alternating circles and squares across the screen.
+
+Mountain Landscape
+Question:
+Draw a mountain landscape using polygons for mountains and circles for the sun. Add a river with a polygon.
+
+ 
+
+ Rainbow Concentric Circles
+Question:
+Draw a series of concentric circles forming a rainbow pattern.

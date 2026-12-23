@@ -1,0 +1,21 @@
+Additional Practice
+
+1- Student Report Card (Tuple Packing & Unpacking)
+
+Make a Student Report card, select the student's name, and see the marks
+
+2-Travel Planner Game (Nested Tuples + Menu)
+
+User selects a city and sees travel details.
+
+3- Quiz Game Using Tuples 
+
+Questions and answers are stored in tuples.
+
+4- Shopping Cart Game (Tuple + Mutable List)
+
+A Tuple holds the cart owner, list inside the tuple changes the details of the cart.
+
+5- Mark Details
+
+Store student data in tuples and calculate pass/fail and grade.

@@ -1,0 +1,26 @@
+Additional Practice
+
+Practice 1: Count Character Frequencies
+
+Problem:
+Write a function char_frequency(s) that takes a string s and returns a dictionary containing the frequency of each character in the string, ignoring spaces.
+
+Practice 2: Group Words by Length
+
+Problem:
+Given a list of words, write a function group_by_length(words) that returns a dictionary where the keys are word lengths, and the values are lists of words of that length.
+
+Practice 3: Merge Dictionaries with Summed Values
+
+Problem:
+Given two dictionaries with numeric values, merge them into one dictionary. If a key exists in both, sum the values.
+
+Practice 4: Find Top N Frequent Elements
+
+Problem:
+Write a function top_n_frequent(lst, n) that returns a dictionary of the top n most frequent elements in the list.
+
+Practice 5: Nested Dictionary Lookup
+
+Problem:
+Given a dictionary representing students and their scores in subjects, write a function average_scores(data) to return a dictionary with each student’s average score.

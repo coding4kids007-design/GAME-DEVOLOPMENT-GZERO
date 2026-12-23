@@ -1,0 +1,21 @@
+Additional Practice
+
+1- Guess the Secret Set Game
+
+Player guesses numbers in a secret set.
+
+2- Online Game Friends List Manager
+
+Manage friend list using add/remove.
+
+3- Unique Word Collector Game
+
+Player enters words; duplicates are ignored automatically.
+
+4-Quiz Answer Checker
+
+Check correct answers using sets.
+
+5-Password Strength Checker
+
+Check unique character count.
